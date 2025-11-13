@@ -1,0 +1,17 @@
+Admin Login
+Username:Admin
+Password:admin123
+
+Lecturer Login
+Username: ben123
+Password: ben123
+
+Username: patrick1
+Password: patrick1
+
+
+Student
+Username: Asingwire
+Password: Asingwire
+
+
