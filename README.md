@@ -96,17 +96,7 @@ git clone <repository-url>
 2. **URL Rewriting**: Ensure mod_rewrite is enabled (Apache)
 3. **Permissions**: Set appropriate file permissions
 
-### Step 4: Access the System
-1. **Open Browser**: Navigate to `http://localhost/edualert/`
-2. **Default Admin Login**:
-   - **Username**: `admin`
-   - **Password**: `admin123`
 
-## Default Credentials
-
-| Role | Username | Password |
-|------|----------|----------|
-| Admin | admin | admin123 |
 
 > **⚠️ Security Note**: Change the default admin password immediately after first login!
 
@@ -132,42 +122,6 @@ git clone <repository-url>
 3. **View Timetable**: See your weekly class schedule
 4. **Course Information**: Access course details and lecturer info
 5. **Stay Updated**: Receive real-time notifications
-
-## File Structure
-
-```
-edualert/
-├── admin/                  # Admin panel pages
-│   ├── dashboard.php
-│   └── users.php
-├── api/                    # API endpoints
-│   └── notifications.php
-├── classes/                # Core classes
-│   └── Auth.php
-├── config/                 # Configuration files
-│   ├── config.php
-│   └── database.php
-├── database/               # Database schema
-│   └── schema.sql
-├── includes/               # Shared components
-│   ├── header.php
-│   └── footer.php
-├── lecturer/               # Lecturer panel pages
-│   ├── dashboard.php
-│   ├── announcements.php
-│   └── timetable.php
-├── models/                 # Data models
-│   ├── User.php
-│   ├── Course.php
-│   ├── Announcement.php
-│   └── Timetable.php
-├── student/                # Student panel pages
-│   ├── dashboard.php
-│   └── notifications.php
-├── index.php              # Main entry point
-├── login.php              # Login page
-└── logout.php             # Logout handler
-```
 
 ## Key Features Explained
 
